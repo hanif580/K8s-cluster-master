@@ -1,0 +1,8 @@
+# This is inventory file defined master and workers nodes
+
+[master]
+master ansible_host=192.168.56.110 ansible_user=root ansible_connection=ssh 
+
+[workers]
+kworker1 ansible_host=192.168.56.112 ansible_user=root ansible_connection=ssh
+#worker2 ansible_host= {{ worker_node2 }} ansible_user="{{ ssh_user }}" ansible_connection=ssh ansible_password="{{ ssh_password }}"
