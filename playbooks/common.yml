@@ -62,7 +62,8 @@
   - name: upgrade all packages
     dnf:
       name: '*'
-      state: present
+      state: latest                                 
+      allowerasing: yes
 
   - name: Installing docker in master and workers node
     dnf: 
